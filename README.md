@@ -1,6 +1,6 @@
 # AI Buddy — UN SDG 4 (Quality Education) Study Assistant
 
-> **Live Demo:** [Chat with AI Buddy directly in your browser]([https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=0b17ae6c-d248-4471-95e3-db731338a372](https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=0b17ae6c-d248-4471-95e3-db731338a372))
+> **Live Demo:** [Chat with AI Buddy directly in your browser](https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=0b17ae6c-d248-4471-95e3-db731338a372)
 
 **AI Buddy** is a conversational AI study assistant built on **Botpress** for the **Lenovo LEAP Gen AI Capstone Project**. Aligned with **UN Sustainable Development Goal 4 (Quality Education)**, it helps students revise core AI, Machine Learning, Deep Learning, and NLP concepts safely using grounded FAQs, structured JSON rules, and strict safety guardrails—all within Botpress Free-plan limits.
 
