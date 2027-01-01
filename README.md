@@ -4,7 +4,6 @@
 
 **AI Buddy** is a conversational AI study assistant built on **Botpress** for the **Lenovo LEAP Gen AI Capstone Project**. Aligned with **UN Sustainable Development Goal 4 (Quality Education)**, it helps students revise core AI, Machine Learning, Deep Learning, and NLP concepts safely using grounded FAQs, structured JSON rules, and strict safety guardrails—all within Botpress Free-plan limits.
 
----
 
 ## Problem Statement
 Many students and self-learners struggle with fragmented study material, lack of instant concept clarification, and unverified answers from general-purpose chatbots. This leads to confusion, weak exam preparation, and exposure to hallucinated facts.
@@ -15,7 +14,6 @@ AI Buddy provides an always-available, lightweight conversational tutor that:
 - Recommends free, open-access learning resources (NPTEL, GeeksforGeeks, Google ML Crash Course, Kaggle Learn).
 - Refuses off-topic prompts, never grades assignments or invents facts, and directs mentorship/escalation queries to `mentor@edubuddy-demo.example`.
 
----
 
 ## Key Features
 - **Grounded Knowledge Base:** Combines a 16-row indexed `faqs.csv` table and a structured `FAQ.json` rules/policy file to prevent hallucinations.
@@ -23,7 +21,6 @@ AI Buddy provides an always-available, lightweight conversational tutor that:
 - **Free-Plan Optimization:** Web search is disabled and responses are kept concise to stay efficiently within Botpress Free-tier limits (1 bot, 500 incoming messages/month, 1,000 table rows, 100 MB vector/file storage, and $5 monthly AI credit).
 - **Web Deployment:** Accessible via both the hosted Botpress chat link and a full-page `index.html` wrapper compatible with **GitHub Pages**.
 
----
 
 ## Repository Structure
 ```text
